@@ -1,0 +1,12 @@
+{
+  "login": "samatch-we",
+  "title": ["KRETEK", "CIGARETTES"],
+  "name": "Kretek Cigarettes",
+  "bio": "I've tried it, and it tastes good.",
+  "class": "Kiosk regular",
+  "farewell": "Thanks for stopping by.",
+  "ignoreLanguages": [],
+  "ignoreRepos": [],
+  "maxPacks": 6,
+  "packs": []
+}
